@@ -4,8 +4,8 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "node init && astro dev",
-    "build": "node init && astro build",
+    "dev": "astro dev",
+    "build": "astro build",
     "lint": "oxlint",
     "preview": "astro preview"
   },
